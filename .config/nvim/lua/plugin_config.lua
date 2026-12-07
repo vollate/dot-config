@@ -345,7 +345,7 @@ function M.setup_coc()
         'coc-clangd',
         'coc-rust-analyzer',
         'coc-kotlin',
-        'coc-html',
+        --'coc-html',
         'coc-css',
         'coc-markdownlint',
         'coc-go',
