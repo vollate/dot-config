@@ -342,7 +342,6 @@ function M.setup_coc()
         'coc-pyright',
         'coc-eslint',
         'coc-prettier',
-        'coc-clangd',
         'coc-rust-analyzer',
         'coc-kotlin',
         --'coc-html',

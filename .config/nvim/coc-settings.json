@@ -6,8 +6,24 @@
   "suggest.detailField": "preview",
   "suggest.snippetIndicator": "",
   "suggest.triggerCompletionWait": 50,
-  "clangd.path": "clangd",
-  "clangd.checkUpdates": false,
+  "clangd.enabled": false,
+  "[c]": {
+    "semanticTokens.enable": true
+  },
+  "[cpp]": {
+    "semanticTokens.enable": true
+  },
+  "[cuda]": {
+    "semanticTokens.enable": true
+  },
+  "languageserver": {
+    "clice": {
+      "command": "clice",
+      "args": ["serve"],
+      "filetypes": ["c", "cpp", "objc", "objcpp", "cuda", "hip", "opencl"],
+      "rootPatterns": ["clice.toml", "compile_commands.json", ".git"]
+    }
+  },
   "diagnostic.enable": true,
   "diagnostic.errorSign": "✗",
   "diagnostic.warningSign": "‼",
